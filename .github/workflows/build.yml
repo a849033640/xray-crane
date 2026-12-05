@@ -24,3 +24,5 @@ jobs:
           context: .
           push: true
           tags: ghcr.io/a849033640/xray-crane:latest
+          platforms: linux/amd64
+          provenance: false
